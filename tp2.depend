@@ -1,8 +1,0 @@
-# depslib dependency file v1.0
-1796996888 source:c:\users\user\desktop\3a\c++\tp\tp2\date.cpp
-	"date.h"
-	<stdexcept>
-	<string>
-
-1796997017 c:\users\user\desktop\3a\c++\tp\tp2\date.h
-

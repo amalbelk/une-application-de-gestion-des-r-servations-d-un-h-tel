@@ -1,0 +1,12 @@
+# Code::Blocks build output
+bin/
+obj/
+*.exe
+*.depend
+*.layout
+
+# Object and linker files
+*.o
+*.obj
+*.a
+*.lib
