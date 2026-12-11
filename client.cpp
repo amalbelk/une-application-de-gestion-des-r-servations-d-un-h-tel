@@ -22,6 +22,12 @@ std::string client::prenom() const {
 }
 
 void client::afficherClient() const {
-    std::cout << "Client " << identifiant_
-              << " | " << prenom_ << " " << nom_ << std::endl;
+    std::cout << *this << std::endl;
+}
+
+std::ostream& operator<<(std::ostream& os, const client& c) {
+    os << "Client " << c.identifiant()
+       << " | nom : " << c.nom()
+       << " | prenom : " << c.prenom();
+    return os;
 }

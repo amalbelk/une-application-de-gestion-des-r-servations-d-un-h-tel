@@ -18,4 +18,6 @@ public:
     void afficherClient() const;
 };
 
+std::ostream& operator<<(std::ostream& os, const client& c);
+
 #endif
